@@ -64,7 +64,7 @@ google drive, file manager, multi-account, cloud storage
 Developer email: wahyder@gmail.com
 
 ## Privacy policy URL
-https://multidrive.junkwebhosting.net/privacy.html
+https://multidrive.junkwebhosting.net/privacy
 
 (Hosted on the product page's Vercel deployment, from site/privacy.html —
 confirmed live.)
