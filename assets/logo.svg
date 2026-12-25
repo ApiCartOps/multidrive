@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="MultiDrive logo">
+  <rect width="240" height="240" rx="48" fill="#0B57D0" />
+  <g transform="translate(66,66) scale(1.5)">
+    <path fill="#fff" d="M32 35h15l6 7h23a4 4 0 0 1 4 4v23a4 4 0 0 1-4 4H32a4 4 0 0 1-4-4V39a4 4 0 0 1 4-4z" />
+    <circle cx="42" cy="58" r="8" fill="#0B57D0" stroke="#fff" stroke-width="2" />
+    <circle cx="54" cy="58" r="8" fill="#146C2E" stroke="#fff" stroke-width="2" />
+    <circle cx="66" cy="58" r="8" fill="#8E24AA" stroke="#fff" stroke-width="2" />
+  </g>
+</svg>

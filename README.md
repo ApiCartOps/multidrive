@@ -1,4 +1,12 @@
-# MultiDrive
+<p align="center">
+  <img src="assets/banner.svg" alt="MultiDrive" width="520">
+</p>
+
+<p align="center">
+  <img alt="Platform" src="https://img.shields.io/badge/platform-Android-3DDC84">
+  <img alt="Language" src="https://img.shields.io/badge/kotlin-2.4-7F52FF">
+  <img alt="Min SDK" src="https://img.shields.io/badge/minSdk-26-0B57D0">
+</p>
 
 An Android app for working with several Google Drive accounts in one place.
 

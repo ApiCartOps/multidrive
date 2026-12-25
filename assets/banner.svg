@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="160" viewBox="0 0 760 160" role="img" aria-label="MultiDrive">
+  <rect width="760" height="160" fill="#ffffff" />
+  <rect x="24" y="30" width="100" height="100" rx="22" fill="#0B57D0" />
+  <g transform="translate(51,52) scale(0.72)">
+    <path fill="#fff" d="M32 35h15l6 7h23a4 4 0 0 1 4 4v23a4 4 0 0 1-4 4H32a4 4 0 0 1-4-4V39a4 4 0 0 1 4-4z" />
+    <circle cx="42" cy="58" r="8" fill="#0B57D0" stroke="#fff" stroke-width="2" />
+    <circle cx="54" cy="58" r="8" fill="#146C2E" stroke="#fff" stroke-width="2" />
+    <circle cx="66" cy="58" r="8" fill="#8E24AA" stroke="#fff" stroke-width="2" />
+  </g>
+  <text x="152" y="92" font-family="Roboto, Arial, sans-serif" font-size="48" font-weight="500" fill="#1F1F1F">MultiDrive</text>
+  <text x="153" y="122" font-family="Roboto, Arial, sans-serif" font-size="18" fill="#444746">Several Google Drive accounts, in one place</text>
+</svg>
