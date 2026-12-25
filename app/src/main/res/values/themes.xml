@@ -1,0 +1,14 @@
+<resources>
+    <style name="Theme.MultiDrive" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+
+    <!-- Shown the instant the app launches, on every supported Android version, via
+         androidx.core.splashscreen. See MainActivity.onCreate. -->
+    <style name="Theme.MultiDrive.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/brand</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_logo_animated</item>
+        <item name="windowSplashScreenAnimationDuration">650</item>
+        <item name="postSplashScreenTheme">@style/Theme.MultiDrive</item>
+    </style>
+</resources>
