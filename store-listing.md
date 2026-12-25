@@ -90,3 +90,29 @@ or ad SDKs. Matches `PRIVACY_POLICY.md`.
   - Independent security review — **No**.
 - **Committed to Play Families Policy** — No (app isn't targeted at
   children).
+
+## All files access (MANAGE_EXTERNAL_STORAGE) permissions declaration
+
+Required because the manifest declares `MANAGE_EXTERNAL_STORAGE` (confirmed
+in `app/src/main/java/app/multidrive/local/PhoneScreen.kt`, which uses
+`Environment.isExternalStorageManager()` and launches
+`Settings.ACTION_MANAGE_ALL_FILES_ACCESS_PERMISSION`). This form isn't
+available until the developer account is active again — draft answers below
+so it's ready to paste in once Play Console access is restored.
+
+- **Core functionality that requires this permission:** File manager.
+- **Why the app needs broad/all-files access instead of narrower
+  storage APIs (e.g. Storage Access Framework, MediaStore):** MultiDrive's
+  local file manager tab lets a user browse, move, rename, and delete files
+  anywhere on their device's shared storage, and drag files from local
+  storage directly into a Google Drive folder. SAF would require the user to
+  pick a folder through a system dialog every time before it could be
+  browsed or dragged from, and MediaStore only indexes media files, not
+  arbitrary files/folders — neither supports a general-purpose file browser
+  that works across the whole device the way a desktop file manager does.
+- **Suggested justification narrative for the submission notes field:**
+  "MultiDrive includes a built-in file manager for the user's phone storage,
+  shown alongside their Google Drive accounts so files can be dragged
+  directly between local folders and Drive. This requires browsing and
+  managing files anywhere in shared storage, which the Storage Access
+  Framework and MediaStore do not support for a general file-browsing UI."
