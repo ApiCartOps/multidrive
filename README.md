@@ -65,6 +65,42 @@ The last line makes Java trust the Windows certificate store, which downloads on
 The APK is written to `app/build/outputs/apk/debug/app-debug.apk`. The phone needs Android 8.0 or
 newer with Google Play services.
 
+## Release build & Play Store
+
+To build a signed release (`.apk` or the `.aab` Play Store requires), copy
+`keystore.properties.example` to `keystore.properties` and fill in your own
+upload key (instructions are in that file). `keystore.properties` is
+gitignored — it, and the keystore file it points at, must never be committed.
+
+```powershell
+.\gradlew.bat :app:bundleRelease
+```
+
+Without `keystore.properties` the release build still compiles (useful for
+checking that R8 shrinking/minification doesn't break anything) but produces
+an unsigned, uninstallable artifact.
+
+Before submitting to Google Play:
+
+- **Privacy policy URL.** `PRIVACY_POLICY.md` is ready to host; Play Console
+  requires a public URL for it (this repo is private, so that file itself
+  won't serve as one — publish it via GitHub Pages, a gist, or any page you
+  control).
+- **Data safety form.** Answer it from `PRIVACY_POLICY.md`'s "What the app
+  accesses" / "What MultiDrive does not do" sections — in short: no data
+  collected or shared, Drive access token handled on-device only.
+- **Permissions declaration.** The Phone screen's `MANAGE_EXTERNAL_STORAGE`
+  permission needs Play's separate "All files access" permissions
+  declaration form (file manager use case) before the listing can go live.
+- **OAuth consent screen.** Must move from Testing to "In production" in
+  Google Cloud Console. Because the Drive scope is a restricted scope,
+  Google requires an app verification review (and, depending on user count,
+  a CASA security assessment) before production use — start this well ahead
+  of a launch date, it can take days to weeks.
+- **Store listing copy** is drafted in `store-listing.md`.
+- Bump `versionCode` (and usually `versionName`) in `app/build.gradle.kts`
+  for every new release you upload.
+
 ## Limits
 
 - While the consent screen is in Testing, Google expires access after 7 days and asks you to approve

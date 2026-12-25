@@ -1,0 +1,59 @@
+# Play Store listing draft
+
+Copy/paste starting point for the Play Console listing. Edit freely — none of
+this is final.
+
+## App name
+MultiDrive
+
+## Short description (max 80 characters)
+Browse and manage several Google Drive accounts from one app.
+(60 characters)
+
+## Full description (max 4000 characters)
+
+MultiDrive brings all of your Google Drive accounts into one place, so you
+never have to sign out of one account to check another.
+
+**See everything at a glance**
+A dashboard shows combined storage across every account, a breakdown by file
+type, and your most recently changed files — tap any card to jump straight
+into that account.
+
+**Work across accounts**
+Browse folders, upload, download, rename, create folders, and search, all
+within the same screens you'd use for a single account. Move or copy files
+between your Google accounts directly, without downloading and re-uploading.
+
+**Bulk actions**
+Select multiple files at once to download, move, copy, or delete them
+together.
+
+**Your phone, too**
+A built-in local file manager lets you browse, move, and delete files on
+your phone — and drag them straight into a Drive folder.
+
+**Built for wide screens**
+On tablets and foldables, a resizable side panel keeps your accounts and
+folders visible while you work.
+
+**Keep it private**
+Lock the app with a PIN, password, pattern, or your phone's own screen lock
+or fingerprint/face unlock, independent of your Google account sign-in.
+
+MultiDrive talks directly to Google's Drive API from your device. There's no
+MultiDrive server in between, no analytics, and no ads — see the privacy
+policy for details.
+
+## Category
+Productivity
+
+## Tags (optional)
+google drive, file manager, multi-account, cloud storage
+
+## Contact details
+Developer email: (fill in — Play Console requires one, shown publicly)
+
+## Privacy policy URL
+(fill in once PRIVACY_POLICY.md is hosted somewhere public — see the
+checklist in README.md's "Release build & Play Store" section)
