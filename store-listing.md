@@ -3,6 +3,14 @@
 Copy/paste starting point for the Play Console listing. Edit freely — none of
 this is final.
 
+## Graphics
+
+- **App icon (512x512, required):** [`assets/play-store/icon-512.png`](assets/play-store/icon-512.png)
+- **Feature graphic (1024x500, required):** [`assets/play-store/feature-graphic.png`](assets/play-store/feature-graphic.png)
+- **Phone screenshots:** Play requires at least 2. [`assets/product-demo.gif`](assets/product-demo.gif)
+  has the full tour; pull individual frames from it, or take real screenshots once a signed build
+  is installed on a device.
+
 ## App name
 MultiDrive
 
