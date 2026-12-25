@@ -60,7 +60,7 @@ Productivity
 google drive, file manager, multi-account, cloud storage
 
 ## Contact details
-Developer email: (fill in — Play Console requires one, shown publicly)
+Developer email: wahyder@gmail.com
 
 ## Privacy policy URL
 (fill in once PRIVACY_POLICY.md is hosted somewhere public — see the
