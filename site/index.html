@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MultiDrive — several Google Drive accounts, in one place</title>
+<meta name="description" content="MultiDrive brings all of your Google Drive accounts into one Android app. Browse, search, move files between accounts, and manage your phone's storage too.">
+<meta property="og:title" content="MultiDrive">
+<meta property="og:description" content="Several Google Drive accounts, in one place.">
+<meta property="og:image" content="assets/feature-graphic.png">
+<link rel="icon" href="assets/icon-512.png">
+<style>
+  :root {
+    --blue: #0B57D0;
+    --blue-dark: #0842A0;
+    --green: #146C2E;
+    --purple: #8E24AA;
+    --blue-tint: #D3E3FD;
+    --ink: #1F1F1F;
+    --ink-soft: #444;
+    --bg: #FAFAFC;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', Roboto, system-ui, -apple-system, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.5;
+  }
+  a { color: var(--blue); }
+
+  .hero {
+    background: linear-gradient(160deg, var(--blue) 0%, var(--blue-dark) 100%);
+    color: #fff;
+    padding: 72px 24px 96px;
+    text-align: center;
+  }
+  .logo-mark {
+    width: 84px; height: 84px;
+    background: #fff;
+    border-radius: 20px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 24px rgba(0,0,0,.18);
+    margin-bottom: 20px;
+  }
+  .hero h1 {
+    font-size: 40px;
+    font-weight: 600;
+    margin: 0 0 12px;
+  }
+  .hero p.tagline {
+    font-size: 19px;
+    color: var(--blue-tint);
+    margin: 0 auto 36px;
+    max-width: 480px;
+  }
+  .badges { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-bottom: 4px; }
+  .badge {
+    background: rgba(255,255,255,.14);
+    color: #fff;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+  }
+
+  .demo-wrap {
+    max-width: 320px;
+    margin: -56px auto 0;
+    padding: 0 24px;
+    position: relative;
+    z-index: 2;
+  }
+  .demo-wrap img {
+    width: 100%;
+    display: block;
+    border-radius: 28px;
+    box-shadow: 0 24px 48px rgba(11,87,208,.25), 0 4px 16px rgba(0,0,0,.12);
+    border: 8px solid #0b1324;
+  }
+
+  main { max-width: 960px; margin: 0 auto; padding: 96px 24px 64px; }
+
+  .section-title {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 600;
+    margin: 0 0 48px;
+  }
+
+  .features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 28px;
+    margin-bottom: 88px;
+  }
+  .feature {
+    background: #fff;
+    border: 1px solid #E6E6EA;
+    border-radius: 16px;
+    padding: 24px;
+  }
+  .feature .dot {
+    width: 36px; height: 36px;
+    border-radius: 10px;
+    margin-bottom: 14px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px;
+  }
+  .feature h3 { font-size: 17px; margin: 0 0 8px; }
+  .feature p { font-size: 14.5px; color: var(--ink-soft); margin: 0; }
+
+  .cta {
+    background: #fff;
+    border: 1px solid #E6E6EA;
+    border-radius: 20px;
+    padding: 48px 32px;
+    text-align: center;
+    margin-bottom: 24px;
+  }
+  .cta h2 { font-size: 24px; margin: 0 0 12px; }
+  .cta p { color: var(--ink-soft); margin: 0 0 28px; }
+  .cta-row { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+  .btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 15px;
+    text-decoration: none;
+  }
+  .btn-primary { background: var(--blue); color: #fff; }
+  .btn-secondary { background: #F1F3F9; color: var(--ink); }
+
+  footer {
+    text-align: center;
+    padding: 32px 24px 48px;
+    color: #888;
+    font-size: 13px;
+  }
+</style>
+</head>
+<body>
+
+  <section class="hero">
+    <div class="logo-mark">
+      <svg width="52" height="52" viewBox="18 18 72 72">
+        <path fill="var(--blue)" d="M32 35h15l6 7h23a4 4 0 014 4v23a4 4 0 01-4 4H32a4 4 0 01-4-4V39a4 4 0 014-4z"/>
+        <circle cx="42" cy="58" r="8" fill="var(--blue)"/>
+        <circle cx="54" cy="58" r="8" fill="var(--green)"/>
+        <circle cx="66" cy="58" r="8" fill="var(--purple)"/>
+      </svg>
+    </div>
+    <h1>MultiDrive</h1>
+    <p class="tagline">Several Google Drive accounts, in one place — no more signing out of one to check another.</p>
+    <div class="badges">
+      <span class="badge">Android 8.0+</span>
+      <span class="badge">No ads, no analytics</span>
+      <span class="badge">Free</span>
+    </div>
+  </section>
+
+  <div class="demo-wrap">
+    <img src="assets/product-demo.gif" alt="MultiDrive product tour: accounts, files, dashboard, multi-select, side panel, reorder, drag-and-drop, phone storage and app lock">
+  </div>
+
+  <main>
+    <h2 class="section-title">What it does</h2>
+    <div class="features">
+      <div class="feature">
+        <div class="dot" style="background:var(--blue-tint)">📊</div>
+        <h3>See everything at a glance</h3>
+        <p>A dashboard shows combined storage across every account, a breakdown by file type, and your most recently changed files.</p>
+      </div>
+      <div class="feature">
+        <div class="dot" style="background:#E6F4EA">🔀</div>
+        <h3>Work across accounts</h3>
+        <p>Browse, upload, download, rename, create folders, and search — move or copy files between accounts directly, no re-uploading.</p>
+      </div>
+      <div class="feature">
+        <div class="dot" style="background:#F3E5F7">✅</div>
+        <h3>Bulk actions</h3>
+        <p>Select multiple files at once to download, move, copy, or delete them together.</p>
+      </div>
+      <div class="feature">
+        <div class="dot" style="background:var(--blue-tint)">📱</div>
+        <h3>Your phone, too</h3>
+        <p>A built-in local file manager lets you browse, move, and delete files on your phone — drag them straight into a Drive folder.</p>
+      </div>
+      <div class="feature">
+        <div class="dot" style="background:#E6F4EA">🖥️</div>
+        <h3>Built for wide screens</h3>
+        <p>On tablets and foldables, a resizable side panel keeps your accounts and folders visible while you work.</p>
+      </div>
+      <div class="feature">
+        <div class="dot" style="background:#F3E5F7">🔒</div>
+        <h3>Keep it private</h3>
+        <p>Lock the app with a PIN, password, pattern, or your phone's own screen lock or fingerprint/face unlock.</p>
+      </div>
+    </div>
+
+    <div class="cta">
+      <h2>No MultiDrive server, ever</h2>
+      <p>MultiDrive talks directly to Google's Drive API from your device. There's no server in between, no analytics, and no ads.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#">Coming soon to Google Play</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    MultiDrive is an independent app and is not affiliated with Google.
+  </footer>
+
+</body>
+</html>
