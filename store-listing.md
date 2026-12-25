@@ -68,3 +68,25 @@ https://multidrive.junkwebhosting.net/privacy
 
 (Hosted on the product page's Vercel deployment, from site/privacy.html —
 confirmed live.)
+
+## Data safety form answers
+
+Confirmed from the code: only `INTERNET` and `MANAGE_EXTERNAL_STORAGE` /
+`WRITE_EXTERNAL_STORAGE` permissions; the only third-party SDK is
+`play-services-auth` (Google Sign-In) — no Firebase, Crashlytics, Analytics,
+or ad SDKs. Matches `PRIVACY_POLICY.md`.
+
+- **Does your app collect or share any of the required user data types?**
+  No. The app has no backend; Drive API calls and the OAuth token go
+  straight from the device to Google's own servers for the user's own
+  account, and nothing is transmitted to, or stored by, the developer.
+- **Data types:** none to declare (no collection in Play's sense — nothing
+  leaves the device to a server the developer controls).
+- **Security practices:**
+  - Data is encrypted in transit — **Yes** (all API calls are HTTPS).
+  - Users can request data deletion — **Not applicable** (no developer-held
+    account or data; users revoke Drive access from their Google Account or
+    by removing the account in-app).
+  - Independent security review — **No**.
+- **Committed to Play Families Policy** — No (app isn't targeted at
+  children).
