@@ -88,10 +88,9 @@ an unsigned, uninstallable artifact.
 
 Before submitting to Google Play:
 
-- **Privacy policy URL.** `PRIVACY_POLICY.md` is ready to host; Play Console
-  requires a public URL for it (this repo is private, so that file itself
-  won't serve as one — publish it via GitHub Pages, a gist, or any page you
-  control).
+- **Privacy policy URL.** Done — live at
+  <https://multidrive.junkwebhosting.net/privacy> (served from
+  `site/privacy.html` on the product page's Vercel deployment).
 - **Data safety form.** Answer it from `PRIVACY_POLICY.md`'s "What the app
   accesses" / "What MultiDrive does not do" sections — in short: no data
   collected or shared, Drive access token handled on-device only.

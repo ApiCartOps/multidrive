@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — MultiDrive</title>
+<link rel="icon" href="assets/icon-512.png">
+<style>
+  :root { --blue: #0B57D0; --ink: #1F1F1F; --ink-soft: #444; --bg: #FAFAFC; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: 'Segoe UI', Roboto, system-ui, -apple-system, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.6;
+    margin: 0;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 56px 24px 80px; }
+  a { color: var(--blue); }
+  a.back { display: inline-block; margin-bottom: 24px; font-size: 14px; text-decoration: none; }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  .updated { color: #888; font-size: 13.5px; margin: 0 0 32px; }
+  h2 { font-size: 19px; margin: 36px 0 12px; }
+  p, li { color: var(--ink-soft); font-size: 15px; }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 10px; }
+</style>
+</head>
+<body>
+  <main>
+    <a class="back" href="/">&larr; MultiDrive</a>
+    <h1>Privacy Policy for MultiDrive</h1>
+    <p class="updated">Last updated: December 26, 2026</p>
+
+    <p>MultiDrive is an Android app that lets you browse and manage files across several of your own Google Drive accounts, and across your phone's local storage, from one screen.</p>
+
+    <h2>What the app accesses</h2>
+    <ul>
+      <li><strong>Google Drive data.</strong> When you add a Google account, MultiDrive uses Google Sign-In to get an access token for the Drive API, scoped to the files and folders you work with in the app (list, open, upload, download, rename, move, trash, and search). That token is used only to talk to Google's Drive API directly from your device; it is never sent anywhere else.</li>
+      <li><strong>Phone storage.</strong> The Phone tab reads and writes files on your device only when you open that tab and explicitly grant file access, so you can browse, move, and delete local files the same way you do Drive files. Nothing on your phone is uploaded to Drive, or anywhere else, unless you choose to copy or upload it yourself.</li>
+      <li><strong>App lock.</strong> If you turn on app lock, your PIN/password/pattern (or your phone's own screen lock / biometric check) is verified entirely on-device by Android's own APIs. MultiDrive never sees or stores your device's screen-lock credentials, and any PIN/password/pattern you set for the app is stored only on your device.</li>
+    </ul>
+
+    <h2>What MultiDrive does not do</h2>
+    <ul>
+      <li>MultiDrive has no backend server of its own. There is nothing for us to collect: your files, their contents, and your account tokens never pass through any server we operate.</li>
+      <li>The app includes no analytics, advertising, or crash-reporting SDKs, and shares no data with third parties.</li>
+      <li>Nothing you do in the app is linked to an identity we hold, because we don't hold one.</li>
+    </ul>
+
+    <h2>Permissions</h2>
+    <ul>
+      <li><strong>Internet</strong> — to call the Google Drive API and Google Sign-In.</li>
+      <li><strong>All files access (MANAGE_EXTERNAL_STORAGE)</strong> — requested only when you open the Phone tab, so the file manager can browse, move, and delete files anywhere on your device, not just inside the app's own folder.</li>
+    </ul>
+
+    <h2>Your choices</h2>
+    <p>You can remove a Google account from MultiDrive at any time from the Accounts screen, which revokes the app's access to that account's Drive data. You can also revoke MultiDrive's Drive access directly from your Google Account's security settings at any time.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy can be raised as an issue on the project's GitHub repository.</p>
+  </main>
+</body>
+</html>

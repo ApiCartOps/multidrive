@@ -64,8 +64,10 @@ google drive, file manager, multi-account, cloud storage
 Developer email: wahyder@gmail.com
 
 ## Privacy policy URL
-https://apicartops.github.io/multidrive/privacy-policy.html
+https://multidrive.junkwebhosting.net/privacy
 
-(Served from docs/privacy-policy.html via GitHub Pages. Requires the repo to
-be public and Pages enabled — Settings > Pages > Source: Deploy from branch,
-main, /docs.)
+(Hosted on the product page's Vercel deployment, from site/privacy.html —
+already live, no repo visibility change needed. An alternative via GitHub
+Pages is also prepared at docs/privacy-policy.html, but that needs the repo
+to be public and Pages enabled — Settings > Pages > Source: Deploy from
+branch, main, /docs.)
