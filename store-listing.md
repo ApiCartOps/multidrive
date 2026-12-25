@@ -7,9 +7,10 @@ this is final.
 
 - **App icon (512x512, required):** [`assets/play-store/icon-512.png`](assets/play-store/icon-512.png)
 - **Feature graphic (1024x500, required):** [`assets/play-store/feature-graphic.png`](assets/play-store/feature-graphic.png)
-- **Phone screenshots:** Play requires at least 2. [`assets/product-demo.gif`](assets/product-demo.gif)
-  has the full tour; pull individual frames from it, or take real screenshots once a signed build
-  is installed on a device.
+- **Phone screenshots (390x780, within Play's 2:1 limit):**
+  [`assets/play-store/screenshots/`](assets/play-store/screenshots/) — accounts, files, dashboard,
+  side panel, security. [`assets/product-demo.gif`](assets/product-demo.gif) has the full tour if
+  you want more; real screenshots from a signed build on a device are fine too.
 
 ## App name
 MultiDrive
