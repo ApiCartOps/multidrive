@@ -64,5 +64,8 @@ google drive, file manager, multi-account, cloud storage
 Developer email: wahyder@gmail.com
 
 ## Privacy policy URL
-(fill in once PRIVACY_POLICY.md is hosted somewhere public — see the
-checklist in README.md's "Release build & Play Store" section)
+https://apicartops.github.io/multidrive/privacy-policy.html
+
+(Served from docs/privacy-policy.html via GitHub Pages. Requires the repo to
+be public and Pages enabled — Settings > Pages > Source: Deploy from branch,
+main, /docs.)
