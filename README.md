@@ -10,6 +10,10 @@
 
 An Android app for working with several Google Drive accounts in one place.
 
+<p align="center">
+  <img src="assets/product-demo.gif" alt="MultiDrive product tour" width="280">
+</p>
+
 ## Features
 
 - Add any number of Google accounts, and see each one's storage plus the combined total
